@@ -1,0 +1,21 @@
+========================================
+  CARA MENJALANKAN PROJECT D7
+========================================
+
+1. IMPORT DATABASE
+   - Buka phpMyAdmin (http://localhost/phpmyadmin)
+   - Import file: database/siswa.sql
+   - Atau jalankan SQL manual untuk membuat database dan tabel
+
+2. PASTIKAN XAMPP BERJALAN
+   - Jalankan Apache
+   - Jalankan MySQL
+
+3. AKSES APLIKASI
+   - Buka browser: http://localhost/projectfeb-database/
+
+4. KONFIGURASI (jika perlu)
+   - Edit config.php jika user/password MySQL berbeda
+   - Default: root, password kosong
+
+========================================
